@@ -13,6 +13,7 @@ import okhttp3.ResponseBody;
 import com.example.techwaytcc.lari.bueno.model.CursosResponse;
 import retrofit2.http.GET;
 import com.example.techwaytcc.lari.bueno.model.FaculdadesResponse;
+import com.example.techwaytcc.lari.bueno.model.RecuperarSenhaRequest;
 public interface ApiService {
 
     @Headers("Content-Type: application/json")
@@ -36,4 +37,8 @@ public interface ApiService {
 
     @GET("techway/api/faculdades_listar.php")
     Call<FaculdadesResponse> listarFaculdades();
+
+    @Headers("Content-Type: application/json")
+    @POST("techway/api/redefinir_senha.php")
+    Call<CadastroResponse> redefinirSenha(@Body RecuperarSenhaRequest request);
 }

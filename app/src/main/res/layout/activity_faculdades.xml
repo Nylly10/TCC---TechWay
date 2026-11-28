@@ -182,7 +182,7 @@
                             android:layout_height="14dp"
                             android:importantForAccessibility="no"
                             android:src="@drawable/ic_heart_filled"
-                            android:tint="#DCE6FB" />
+                            app:tint="#DCE6FB"  />
 
                         <TextView
                             android:id="@+id/txtSalvos"

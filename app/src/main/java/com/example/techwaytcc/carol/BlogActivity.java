@@ -53,6 +53,7 @@ public class BlogActivity extends AppCompatActivity {
         Navegacao.ligar(this, -1, findViewById(R.id.chipResultado), Navegacao.RESULTADO);
         Navegacao.ligar(this, -1, findViewById(R.id.chipAreas), Navegacao.AREAS);
         Navegacao.ligar(this, -1, findViewById(R.id.chipCursos), Navegacao.CURSOS);
+        Navegacao.ligar(this, -1, findViewById(R.id.chipFaculdades), Navegacao.FACULDADES);
 
         // ---------- Botão do cartão de destaque ----------
         Navegacao.ligar(this, -1, findViewById(R.id.btnFazerTeste), Navegacao.TESTE);
