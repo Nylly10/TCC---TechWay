@@ -80,6 +80,7 @@ public class AreaTI extends AppCompatActivity {
         Navegacao.ligar(this, Navegacao.AREAS, findViewById(R.id.chipResultado), Navegacao.RESULTADO);
         Navegacao.ligar(this, Navegacao.AREAS, findViewById(R.id.chipAreas), Navegacao.AREAS);
         Navegacao.ligar(this, Navegacao.AREAS, findViewById(R.id.chipCursos), Navegacao.CURSOS);
+        Navegacao.ligar(this, Navegacao.AREAS, findViewById(R.id.chipFaculdades), Navegacao.FACULDADES);
 
         btnProgramacao.setOnClickListener(v -> {
             boolean abrir =

@@ -67,6 +67,7 @@ public class MainActivity extends AppCompatActivity {
         Navegacao.ligar(this, Navegacao.TESTE, findViewById(R.id.chipResultado), Navegacao.RESULTADO);
         Navegacao.ligar(this, Navegacao.TESTE, findViewById(R.id.chipAreas), Navegacao.AREAS);
         Navegacao.ligar(this, Navegacao.TESTE, findViewById(R.id.chipCursos), Navegacao.CURSOS);
+        Navegacao.ligar(this, Navegacao.TESTE, findViewById(R.id.chipFaculdades), Navegacao.FACULDADES);
 
         atualizarTela();
     }

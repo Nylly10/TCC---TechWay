@@ -87,8 +87,10 @@ public class FaculdadesActivity extends AppCompatActivity implements FaculdadeAd
         Navegacao.ligar(this, Navegacao.FACULDADES, findViewById(R.id.chipTeste), Navegacao.TESTE);
         Navegacao.ligar(this, Navegacao.FACULDADES, findViewById(R.id.chipResultado), Navegacao.RESULTADO);
         Navegacao.ligar(this, Navegacao.FACULDADES, findViewById(R.id.chipAreas), Navegacao.AREAS);
+        Navegacao.ligar(this, Navegacao.FACULDADES, findViewById(R.id.chipFaculdades), Navegacao.FACULDADES);
         Navegacao.ligar(this, Navegacao.FACULDADES, findViewById(R.id.chipCursos), Navegacao.CURSOS);
-        Navegacao.configurarMenuInferior(this, Navegacao.FACULDADES);
+
+                Navegacao.configurarMenuInferior(this, Navegacao.FACULDADES);
 
         // Lista
         adapter = new FaculdadeAdapter(this);

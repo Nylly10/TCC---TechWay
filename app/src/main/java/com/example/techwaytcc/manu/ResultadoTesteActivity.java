@@ -36,7 +36,7 @@ public class ResultadoTesteActivity extends AppCompatActivity {
         Navegacao.ligar(this, Navegacao.RESULTADO, findViewById(R.id.chipResultado), Navegacao.RESULTADO);
         Navegacao.ligar(this, Navegacao.RESULTADO, findViewById(R.id.chipAreas), Navegacao.AREAS);
         Navegacao.ligar(this, Navegacao.RESULTADO, findViewById(R.id.chipCursos), Navegacao.CURSOS);
-
+        Navegacao.ligar(this, Navegacao.RESULTADO, findViewById(R.id.chipFaculdades), Navegacao.FACULDADES);
         // RECEBER RESPOSTAS
         int[] respostas = getIntent().getIntArrayExtra("respostas");
 

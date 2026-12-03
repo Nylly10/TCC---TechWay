@@ -51,6 +51,7 @@ public class Perfil extends AppCompatActivity {
         Navegacao.ligar(this, Navegacao.PERFIL, findViewById(R.id.chipResultado), Navegacao.RESULTADO);
         Navegacao.ligar(this, Navegacao.PERFIL, findViewById(R.id.chipAreas), Navegacao.AREAS);
         Navegacao.ligar(this, Navegacao.PERFIL, findViewById(R.id.chipCursos), Navegacao.CURSOS);
+        Navegacao.ligar(this, Navegacao.PERFIL, findViewById(R.id.chipFaculdades), Navegacao.FACULDADES);
         spinnerGenero = findViewById(R.id.spinnerGenero);
 
         tvNome = findViewById(R.id.tvNome);

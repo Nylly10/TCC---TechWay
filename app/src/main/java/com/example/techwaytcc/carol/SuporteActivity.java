@@ -54,6 +54,7 @@ public class SuporteActivity extends AppCompatActivity {
         Navegacao.ligar(this, Navegacao.SUPORTE, findViewById(R.id.chipAreas), Navegacao.AREAS);
         Navegacao.ligar(this, Navegacao.SUPORTE, findViewById(R.id.chipCursos), Navegacao.CURSOS);
         Navegacao.configurarMenuInferior(this, Navegacao.SUPORTE);
+        Navegacao.ligar(this, Navegacao.SUPORTE, findViewById(R.id.chipFaculdades), Navegacao.FACULDADES);
 
         criarChips();
         configurarContador();

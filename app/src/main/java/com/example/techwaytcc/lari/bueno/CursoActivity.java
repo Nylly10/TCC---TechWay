@@ -96,6 +96,7 @@ public class CursoActivity extends AppCompatActivity implements CursoAdapter.Aco
         Navegacao.ligar(this, Navegacao.CURSOS, findViewById(R.id.chipResultado), Navegacao.RESULTADO);
         Navegacao.ligar(this, Navegacao.CURSOS, findViewById(R.id.chipAreas), Navegacao.AREAS);
         Navegacao.ligar(this, Navegacao.CURSOS, findViewById(R.id.chipCursos), Navegacao.CURSOS);
+        Navegacao.ligar(this, Navegacao.CURSOS, findViewById(R.id.chipFaculdades), Navegacao.FACULDADES);
         Navegacao.configurarMenuInferior(this, Navegacao.CURSOS);
 
         // Lista
