@@ -6,8 +6,10 @@ import android.view.View;
 import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-
+import com.example.techwaytcc.buscar.BuscaGlobalActivity;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.widget.SearchView;
+
 
 import com.example.techwaytcc.Navegacao;
 import com.example.techwaytcc.R;
@@ -20,7 +22,9 @@ public class BlogActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.blog_main);
+        SearchView barraPesquisa = findViewById(R.id.barra_pesquisa2);
 
+        BuscaGlobalActivity.conectar(this, barraPesquisa);
         // ---------- Saudação com o nome de quem entrou ----------
         TextView txtSaudacao = findViewById(R.id.txtSaudacao);
         String nome = Sessao.getNome(this).trim();

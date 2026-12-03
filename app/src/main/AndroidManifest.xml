@@ -77,6 +77,10 @@
             android:windowSoftInputMode="adjustResize" />
 
 
+        <activity
+            android:name="com.example.techwaytcc.buscar.BuscaGlobalActivity"
+            android:exported="false" />
+
 
     </application>
 
